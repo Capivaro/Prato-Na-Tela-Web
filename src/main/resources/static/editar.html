@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar/Excluir</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Editar/Excluir</h1>
+            <button class="btn-voltar" onclick="window.history.back()">← Voltar</button>
+        </header>
+
+        <div class="form-group">
+            <label>Categoria:</label>
+            <select id="categoria">
+                <option value="">Selecione...</option>
+                <option value="receita">Receita</option>
+                <option value="ingrediente">Ingrediente</option>
+                <option value="gosto">Gosto</option>
+                <option value="tipo">Tipo</option>
+            </select>
+            <button id="btnAtualizarItens">Atualizar Lista</button>
+        </div>
+
+        <div id="listaItens" class="lista-itens"></div>
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prato na Tela - My Food List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ My Food List</h1>
+        </header>
+
+        <!-- Filtros -->
+        <div class="filtros">
+            <div class="filtro-group">
+                <label>Tipo:</label>
+                <select id="filtroTipo"><option value="">Todos</option></select>
+            </div>
+            <div class="filtro-group">
+                <label>Gosto:</label>
+                <select id="filtroGosto"><option value="">Todos</option></select>
+            </div>
+            <div class="filtro-group">
+                <label>Nota mínima:</label>
+                <select id="filtroNota">
+                    <option value="">Todas</option>
+                    <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+                </select>
+            </div>
+            <div class="filtro-group">
+                <label>Preço máx (R$):</label>
+                <input type="number" id="filtroPreco" step="0.01" placeholder="Ex: 50">
+            </div>
+            <button id="btnFiltrar">Filtrar</button>
+            <button id="btnLimparFiltros">Limpar</button>
+        </div>
+
+        <!-- Saldo e Total -->
+        <div class="saldo-total">
+            <div class="saldo">
+                <label>Saldo Disponível (R$):</label>
+                <input type="number" id="saldoInput" step="0.01" value="0">
+                <button id="btnAtualizarSaldo">Atualizar</button>
+            </div>
+            <div class="total">
+                <span>Total Selecionado:</span>
+                <span id="totalSelecionado">R$ 0,00</span>
+            </div>
+            <div id="mensagemSaldo" class="mensagem"></div>
+        </div>
+
+        <!-- Lista de Receitas -->
+        <div class="receitas-container">
+            <h2>📋 Receitas Disponíveis</h2>
+            <div id="listaReceitas" class="lista-receitas"></div>
+        </div>
+
+        <!-- Gerenciamento -->
+        <div class="gerenciamento">
+            <div class="card">
+                <h3>➕ Cadastro</h3>
+                <div class="botoes">
+                    <button data-tela="receita">Receita</button>
+                    <button data-tela="ingrediente">Ingrediente</button>
+                    <button data-tela="gosto">Gosto</button>
+                    <button data-tela="tipo">Tipo</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3>✏️ Editar/Excluir</h3>
+                <div class="botoes">
+                    <button id="btnEditarExcluir">Editar/Excluir</button>
+                    <button id="btnAtualizarLista">Atualizar Lista</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
